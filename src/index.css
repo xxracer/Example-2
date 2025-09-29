@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+
 :root {
   /* Color Palette */
   --background-primary: #FFFFFF;
@@ -8,7 +10,7 @@
   --input-background: #F5F5F5;
 
   /* Typography */
-  --font-heading-primary: 'Playfair Display', serif;
+  --font-heading-primary: 'Bebas Neue', cursive;
   --font-heading-secondary: 'Montserrat', sans-serif;
   --font-body: 'Open Sans', sans-serif;
 }
@@ -22,6 +24,7 @@ body {
   color: var(--text-dark-gray);
   font-size: 18px;
   line-height: 1.6;
+  transition: background-color 0.4s ease, color 0.4s ease;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -30,7 +33,10 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
 }
 
-h1 { font-size: 48px; }
+h1 {
+  font-family: var(--font-heading-primary);
+  font-size: 48px;
+}
 h2 { font-size: 32px; }
 
 a {
@@ -53,4 +59,65 @@ a:hover {
   color: var(--text-charcoal);
   margin-bottom: 50px;
   font-family: var(--font-heading-secondary);
+}
+
+/* --- Scroll-Based Color Inversion --- */
+
+.scrolled {
+  background-color: var(--text-charcoal);
+  color: var(--background-primary);
+}
+
+.scrolled .welcome-section,
+.scrolled .programs-section,
+.scrolled .why-choose-us-section,
+.scrolled .facility-section,
+.scrolled .cta-section,
+.scrolled .instagram-feed-section,
+.scrolled .testimonials-section,
+.scrolled .faq-section,
+.scrolled .contact-us-section,
+.scrolled .kids-program-page,
+.scrolled .kids-hero {
+  background-color: transparent;
+}
+
+.scrolled h1,
+.scrolled h2,
+.scrolled h3,
+.scrolled h4,
+.scrolled h5,
+.scrolled h6,
+.scrolled a,
+.scrolled p,
+.scrolled .section-title,
+.scrolled .welcome-seo-text,
+.scrolled .program-description,
+.scrolled .testimonial-author,
+.scrolled .testimonial-quote,
+.scrolled .faq-question {
+  color: var(--background-primary) !important;
+}
+
+.scrolled .program-card,
+.scrolled .testimonial-card {
+  background-color: #1a1a1a;
+  border-color: #333;
+}
+
+.scrolled .faq-container,
+.scrolled .faq-item {
+  border-color: #333;
+}
+
+.scrolled .contact-form-container input,
+.scrolled .contact-form-container textarea {
+  background-color: #2a2a2a;
+  color: var(--background-primary);
+  border-color: #444;
+}
+
+.scrolled .brush-separator,
+.scrolled .why-choose-us-item:not(:last-child)::after {
+    background-color: #555;
 }
